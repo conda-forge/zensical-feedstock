@@ -1,5 +1,5 @@
 context:
-  version: "0.1.6"
+  version: "0.1.7"
 
 package:
   name: zensical
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/z/zensical/zensical-${{ version }}.tar.gz
-    sha256: d8596afd707c5ba6479e0ccb829a43718120c4bb943d6cb55f94a8d5494b8108
+    sha256: 317ede866a0aeafb5b67fb5b2d97f086198ceabe3b3a20ce2cfa73e1c4d189a7
 
 build:
   python:
@@ -68,7 +68,7 @@ requirements:
     - tomli >=2.4.0
     - jinja2 >=3.1
     - pathspec >=1.0.4
-    - zensical-ui ==0.0.45
+    - zensical-ui ==0.0.46
 tests:
   - python:
       imports:
